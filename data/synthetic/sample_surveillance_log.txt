@@ -1,0 +1,18 @@
+SURVEILLANCE & ANPR LOG REPORT
+File: SURVEILLANCE_2026_08_15.txt
+Generated: 15 Aug 2026 18:30 IST
+
+1. Field Observation:
+At 09:15 IST, subject Ravi Sharma (P004) was logged driving vehicle Mahindra Scorpio-N (MH-04-EF-1004) into JNPT Container Terminal Port Yard (L001).
+Subject was observed meeting with Ananya Iyer (P002) at Mumbai Port Trust Warehouse 4 (L002).
+
+2. Cellular & Telecom Intercept:
+Subject placed a 420-second call via phone +91-98200-01004 to interlocutor Rajesh Sharma (P001).
+Call connected through cell tower TWR-MUM-4001.
+
+3. Banking Transaction Record:
+Account IN-SBI-01004 issued wire transfer of Rs 3,48,000.00 INR to account IN-HDFC-01001 under reference TX-20004.
+
+4. Case Linkage:
+Investigation activities cross-referenced with active docket CASE-2026-001 (Operation Sagar Dhwani).
+Assigned Status: Requires Investigator Review.
